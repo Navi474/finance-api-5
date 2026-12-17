@@ -1,0 +1,22 @@
+[
+  {
+    "id": "56271e11-d09f-4c57-8593-f1b101245251",
+    "userId": 4,
+    "type": "expense",
+    "amount": 50,
+    "category": "Кафе/Ресторани",
+    "description": "Банани",
+    "date": "2026-12-16T18:52:13.393Z",
+    "createdAt": "2026-12-16T18:52:13.712Z"
+  },
+  {
+    "id": "4eaa599c-e243-4772-b4d9-e995c183ddf1",
+    "userId": 4,
+    "type": "expense",
+    "amount": 50,
+    "category": "Кафе/Ресторани",
+    "description": "Банани",
+    "date": "2026-12-16T18:52:20.190Z",
+    "createdAt": "2026-12-16T18:52:20.504Z"
+  }
+]
